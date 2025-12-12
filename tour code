@@ -1,0 +1,26 @@
+<!-- SiteVision 360 – Iron Gate Garden Inn Wedding Tour Embed -->
+<div style="
+  position: relative;
+  width: 100%;
+  max-width: 1200px;   /* Optional: change or remove max-width */
+  margin: 0 auto;      /* Center the tour block */
+  padding-top: 56.25%; /* 16:9 aspect ratio. Adjust if needed */
+">
+  <iframe
+    src="https://tour.sitevision360.com/clienttours/irongategardeninn/wedding_venue/index.htm"
+    style="
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    "
+    allowfullscreen
+    webkitallowfullscreen
+    mozallowfullscreen
+    allow="fullscreen; xr-spatial-tracking; accelerometer; gyroscope; magnetometer"
+    loading="lazy"
+  ></iframe>
+</div>
+
